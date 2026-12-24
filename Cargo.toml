@@ -1,0 +1,18 @@
+[package]
+name = "zadok"
+version = "0.1.0"
+edition = "2024"
+description = "A small command line tool that lets AI agents manage Codex sessions through the Codex daemon"
+license = "Apache-2.0"
+readme = "README.md"
+keywords = ["codex", "agents", "cli", "ssh"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+clap = { version = "4.6.10", default-features = false, features = ["std", "derive", "help", "usage", "error-context"] }
+serde_json = "1.0.157"
+shlex = "2.0.1"
+tungstenite = { version = "0.30.0", default-features = false, features = ["handshake"] }
+
+[profile.release]
+strip = true
